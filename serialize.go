@@ -124,7 +124,7 @@ type TNode struct {
 	NumberOfBins       uint32
 	NumberOfItems      uint32
 	ParentId           int64
-	Profit             float32
+	PenalizedProfit    float32
 	TrapezoidSetId     int
 	X                  float32
 	Y                  float32
@@ -229,5 +229,5 @@ func (t Tree) Shapes() []systems.ShapeDefinition {
 }
 
 func nodeDetailsText(n TNode) string {
-	return fmt.Sprintf("Profit    : %v\nItem Area : %v\nGuide Area: %v", n.Profit, n.ItemArea, n.GuideArea)
+	return fmt.Sprintf("PenalizedProfit    : %v\nItem Area : %v\nGuide Area: %v", n.PenalizedProfit, n.ItemArea, n.GuideArea)
 }
